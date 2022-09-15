@@ -23,3 +23,8 @@ Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niide
 
 [RAID-tasot Wikipediassa](https://en.wikipedia.org/wiki/standard_RAID_levels)
 
+2. Ryvästämällä palvelimia (clustering): samat tiedot tallennetaan useamman eri palvelimen muodostamaan ryväkseen eli klusteriin. Tiedot voidaan tallentaa samantaikaisesti tai siten,etää päivitys tapahtuu yhteen palvelimeen, josta tiedot kopioidaan muihin palvelimiin (replikointi, replication)
+
+3. Tapahtumankäsittelyä (transaction) tukevia tietokantoja käyttämällä: Tietokantaan tehdyt muutokset (CUD, Create, Update, Delete) kirjoitetaan
+tietokantatiedoston (database file) lisäksi erilliseen tapahtumalokitiedostoon (transaction log).
+
