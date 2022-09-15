@@ -30,5 +30,5 @@ tietokantatiedoston (database file) lisäksi erilliseen tapahtumalokitiedostoon 
 
 Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaalikopiot + häntäloki (tail log)
 
-**Palauttamista pitää säännöllisesti testata testiympäristössä**
+**Palauttamista pitää säännöllisesti testata testiympäristössä**, varmistusmedian sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
 
